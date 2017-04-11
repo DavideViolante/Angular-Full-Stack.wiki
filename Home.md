@@ -24,10 +24,10 @@ This wiki is created by the author of this repository to help you understand thi
 * `node dist/server/app.js`: runs the backend server using Node.
 
 ### What does `npm start` do?
-* This is usually executed in production when you deployed your application. This command simply executes `node dist/server/app.js`, so it runs the app using Node. Before this command you need:
- * a MongoDB server running
- * to create a bundle using `ng build`
- * to compile TypeScript to JavaScript using `tsc -p server`.
+* This is usually executed in production when you deployed your application. This command simply executes `node dist/server/app.js`, so it runs the app using Node. Before this command:
+  * you need a MongoDB server running
+  * you need to create a bundle using `ng build`
+  * you need to compile TypeScript to JavaScript using `tsc -p server`.
 
 ### How to use a remote MongoDB server?
 * Edit `db.ts` file, line 2.
