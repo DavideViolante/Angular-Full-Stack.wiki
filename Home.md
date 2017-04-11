@@ -3,11 +3,22 @@ Welcome to the Angular-Full-Stack wiki!
 This wiki is created by the author of this repository to help you understand this project.
 
 ### Why Angular Full Stack?
-* use one language (TypeScript) for the whole stack
-* have a complete full stack application using the latest Angular
+* Have a complete full stack application using the latest Angular
+* Use one language (TypeScript) for the whole stack
 
-### Is the project generated?
+### How did you create this project?
 * Most part of the frontend is automatically generated using [Angular CLI](https://cli.angular.io)
-* The backend is made from scratch
+* The backend and the rest is made from scratch
 
-### 
+### What does `npm run dev` do?
+* `mongod`: runs MongoDB daemon, so a local MongoDB database
+* `ng serve -pc proxy.conf.json --open`: builds the app, [serves it](https://github.com/angular/angular-cli/wiki/serve) from memory, watches for changes and open it in the browser. It uses a [proxy](https://github.com/angular/angular-cli/wiki/stories-proxy) for the backend server
+* `tsc -w -p server`: [compiles TypeScript](https://www.typescriptlang.org/docs/handbook/compiler-options.html) code from `server` folder into JavaScript. It also watches for changes
+* `nodemon`: runs app.js file (generated using tsc) while [watching](https://github.com/remy/nodemon) for changes. It uses `nodemon.json` config file
+* All the previous commands are executed [concurrently](https://github.com/kimmobrunfeldt/concurrently)
+
+### What does `npm run prod` do?
+* `mongod`: same as above
+* `ng build -aot -prod`: builds the app using [AOT](https://angular.io/docs/ts/latest/cookbook/aot-compiler.html) and generates a production bundle in `dist` folder
+* `tsc -p server`: same as above, but doesn't watch for changes
+* `node dist/server/app.js`: runs the server using Node
