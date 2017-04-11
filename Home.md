@@ -22,3 +22,7 @@ This wiki is created by the author of this repository to help you understand thi
 * `ng build -aot -prod`: builds the app using [AOT](https://angular.io/docs/ts/latest/cookbook/aot-compiler.html) and generates a production bundle in `dist` folder
 * `tsc -p server`: same as above, but doesn't watch for changes
 * `node dist/server/app.js`: runs the server using Node
+
+### How to use a remote MongoDB server?
+* Edit db.ts file, line 2
+* Remove any reference about executing `mongod` command from `package.json`
