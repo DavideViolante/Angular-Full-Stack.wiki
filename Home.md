@@ -30,5 +30,5 @@ This wiki is created by the author of this repository to help you understand thi
   * you need to compile TypeScript to JavaScript using `tsc -p server`.
 
 ### How to use a remote MongoDB server?
-* Edit `db.ts` file, line 2.
+* Edit `.env` file, line 1.
 * Remove any reference about `mongod` from `package.json`
