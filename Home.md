@@ -14,7 +14,7 @@ This wiki is created by the author of this repository to help you understand thi
 * `mongod`: runs MongoDB daemon, so a local MongoDB database.
 * `ng serve -pc proxy.conf.json --open`: builds the app, [serves it](https://github.com/angular/angular-cli/wiki/serve) from memory, watches for changes and open it in the browser. It uses a [proxy](https://github.com/angular/angular-cli/wiki/stories-proxy) for the backend server.
 * `tsc -w -p server`: [compiles TypeScript](https://www.typescriptlang.org/docs/handbook/compiler-options.html) into JavaScript from `server` folder to `dist/server` folder. It also watches for changes.
-* `nodemon`: runs backend app.js file (generated using tsc) while [watching](https://github.com/remy/nodemon) for changes. It uses `nodemon.json` config file.
+* `nodemon`: runs backend app.js file (generated using tsc) while [watching](https://github.com/remy/nodemon) for changes.
 * All the previous commands are executed [concurrently](https://github.com/kimmobrunfeldt/concurrently).
 
 ### What does `npm run prod` do?
