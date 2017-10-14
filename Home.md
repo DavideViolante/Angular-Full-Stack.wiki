@@ -30,5 +30,11 @@ This wiki is created by the author of this repository to help you understand thi
   * you need to compile TypeScript to JavaScript using `tsc -p server`.
 
 ### How to use a remote MongoDB server?
-* Edit `.env` file, line 1.
+* Edit `.env` file, line 1 and 2.
 * Remove any reference about `mongod` from `package.json`
+
+### Deploy: what does `postinstall` script do?
+* The postinstall is executed after all dependencies are installed and it's used to create the production bundle on Heroku server. In this way you don't need to push the `dist` folder.
+
+### Deploy: why I've to move some devDependencies to dependencies?
+* You have to move some dependencies because you need to install that packages on the server, otherwise commands like `ng build` wouldn't work.
