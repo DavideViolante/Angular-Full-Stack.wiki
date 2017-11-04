@@ -37,7 +37,7 @@ This wiki is created by the author of this repository to help you understand thi
 * Place all your static files, such as images, in `client/assets` folder.
 
 ### How to install external libraries such as jQuery?
-* Install your library using `npm i jquery`.
+* Install your library using `npm i jquery --save`.
 * Edit `.angular-cli.json` file and add the path of jquery to the `scripts` and/or `styles` array.
 
 ### Deploy: what does `postinstall` script do?
