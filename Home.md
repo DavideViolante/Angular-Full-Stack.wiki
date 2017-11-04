@@ -33,6 +33,13 @@ This wiki is created by the author of this repository to help you understand thi
 * Edit `.env` file, line 1 and 2.
 * Remove any reference about `mongod` from `package.json`
 
+### How to serve static files? Where to locate them?
+* Place all your static files, such as images, in `client/assets` folder
+
+### How to install external libraries such as jQuery?
+* Install your library using `npm i libraryname`
+* Edit `.angular-cli.json` file and add the path of libraryname to the scripts and/or styles array.
+
 ### Deploy: what does `postinstall` script do?
 * The `postinstall` script is executed after all dependencies are installed and it's used to compile TypeScript to JavaScript and to create the production bundle on Heroku server. In this way you don't need to push the `dist` folder.
 
