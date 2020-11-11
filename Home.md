@@ -33,6 +33,19 @@ This wiki is created by the author of this repository to help you understand thi
 * Edit `.env` file, line 1 and 2.
 * Remove any reference about `mongod` from `package.json`.
 
+### How to deploy to EC2?
+* Edit the EC2 security group and add TCP port 3000 as an Inbound rule for source 0.0.0.0/0
+* Clone this repo into the EC2 machine
+* If you use a remote MongoDB instance, edit `.env` file
+* Run `npm ci`
+* Run `npm run build` or `npm run buildprod`
+* Run `npm run buildbe`
+* Run `npm start`
+* The app is now running and listening on port 3000
+
+### How to deploy to EC2 only the bundle?
+* As before, but don't clone the repo, just the .env, package*.json and dist folder
+
 ### How to serve static files? Where to locate them?
 * Place all your static files, such as images, in `client/assets` folder.
 
